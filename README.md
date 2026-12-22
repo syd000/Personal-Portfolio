@@ -1,56 +1,98 @@
-# sv
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+# Personal Portfolio
 
-## Creating a project
+A personal portfolio website showcasing my projects, technical skills, experience, and interests in software development and computer science.
 
-If you're seeing this, you've probably already done this step. Congrats!
+Built to serve as a central place to explore my work, learn more about me, and get in touch.
 
-```sh
-# create a new project
-npx sv create my-app
-```
+## Live Website
 
-To recreate this project with the same configuration:
+**[View Portfolio](https://google.com)**
 
-```sh
-# recreate this project
-npx sv@1.12.1 create --template minimal --types ts --no-add-ons --install npm .
-```
+## Features
 
-## Adding features
+- **Home:** Introduction and overview of my interests.
+- **Projects:** Selected personal, academic, and collaborative projects.
+- **About:** Education, technical skills, and areas of interest.
+- **Resume:** Downloadable copy of my resume.
+- **Contact:** Links to my email, GitHub, and LinkedIn.
+- **Responsive Design:** Layout adapts to desktop and mobile screens.
+- **Dark Theme:** Custom dark navy color palette with blue accents and glowing borders.
 
-Add features to your project with `sv add`:
+## Technologies
 
-```sh
-npx sv add
-```
+- **Framework:** SvelteKit
+- **Language:** TypeScript
+- **Styling:** CSS
+- **Build Tool:** Vite
+- **Package Manager:** npm
 
-For example, to add Tailwind CSS:
+## Running Locally
 
-```sh
-npx sv add tailwindcss
-```
+### Prerequisites
 
-## Developing
+- [Node.js](https://nodejs.org/)
+- npm
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+### Installation
 
-```sh
-npm run dev
+1. Clone the repository:
 
-# or start the server and open the app in a new browser tab
+   ```bash
+   git clone https://github.com/syd000/Personal-Portfolio.git
+   ```
+
+2. Navigate into the project directory:
+
+   ```bash
+   cd Personal-Portfolio.git
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal, usually:
+
+   ```text
+   http://localhost:5173
+   ```
+
+To automatically open the website in your browser:
+
+```bash
 npm run dev -- --open
 ```
 
 ## Building
 
-To create a production version of your app:
+Create a production build:
 
-```sh
+```bash
 npm run build
 ```
 
-You can preview the production build with `npm run preview`.
+Preview the production build locally:
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+```bash
+npm run preview
+```
+
+## Future Improvements
+
+- Add more project showcases and screenshots.
+- Improve project filtering and navigation.
+- Add animations and interactive elements.
+- Expand the portfolio as I complete new projects.
+
+---
+
+Built with SvelteKit.
