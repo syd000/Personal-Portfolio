@@ -7,9 +7,7 @@ Built to serve as a central place to explore my work, learn more about me, and g
 
 ## Live Website
 
-<a href="https://google.com" target="_blank" rel="noopener noreferrer">
-  View Portfolio ↗
-</a>
+[View Portfolio ↗](https://google.com)
 
 ## Features
 
