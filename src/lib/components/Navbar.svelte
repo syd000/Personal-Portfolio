@@ -13,7 +13,7 @@
 
 <nav class="navbar">
     <a href="#home" class="logo" onclick={() => menuOpen = false}>
-        YourName<span>.</span>
+        Sydney Fung<span>.</span>
     </a>
 
     <button
@@ -39,12 +39,24 @@
 
 <style>
     .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+
         display: flex;
         align-items: center;
         justify-content: space-between;
-        max-width: 1100px;
-        margin: 0 auto;
-        padding: 22px 24px;
+
+        padding: 22px max(24px, calc((100% - 1100px) / 2));
+
+        background: rgba(11, 17, 27, 0.85);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+
+        border-bottom: 1px solid var(--border-blue);
+        box-shadow: 0 4px 20px var(--blue-glow-soft);
     }
 
     .logo {

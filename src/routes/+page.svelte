@@ -6,10 +6,10 @@
 </script>
 
 <svelte:head>
-    <title>Your Name | Portfolio</title>
+    <title>Sydney Fung | Personal Site</title>
     <meta
         name="description"
-        content="Personal portfolio of Your Name, a computer science student and developer."
+        content="Personal portfolio of Sydney Fung, a computer science student and developer."
     />
 </svelte:head>
 
@@ -23,7 +23,7 @@
             <span class="eyebrow">COMPUTER SCIENCE STUDENT & DEVELOPER</span>
 
             <h1>
-                Hi, I'm <span>Your Name.</span>
+                Hi, I'm <span>Sydney Fung.</span>
             </h1>
 
             <h2>
@@ -48,13 +48,13 @@
             </div>
 
             <div class="social-links">
-                <a href="https://github.com/YOUR_USERNAME"
+                <a href="https://github.com/syd000"
                    target="_blank"
                    rel="noopener noreferrer">
                     GitHub ↗
                 </a>
 
-                <a href="https://linkedin.com/in/YOUR_USERNAME"
+                <a href="https://www.linkedin.com/in/sydney-fung/"
                    target="_blank"
                    rel="noopener noreferrer">
                     LinkedIn ↗
@@ -188,16 +188,16 @@
                 collaborate, or talk about technology.
             </p>
 
-            <a href="mailto:YOUR_EMAIL@example.com" class="button primary">
+            <a href="mailto:sydney.fung@me.com" class="button primary">
                 Email Me →
             </a>
 
             <div class="social-links">
-                <a href="https://github.com/YOUR_USERNAME">
+                <a href="https://github.com/syd000">
                     GitHub
                 </a>
 
-                <a href="https://linkedin.com/in/YOUR_USERNAME">
+                <a href="https://linkedin.com/in/sydney-fung">
                     LinkedIn
                 </a>
             </div>
@@ -207,5 +207,5 @@
 </main>
 
 <footer>
-    <p>© 2026 Your Name. Built with SvelteKit.</p>
+    <p>© 2026 Sydney Fung. Built with SvelteKit.</p>
 </footer>

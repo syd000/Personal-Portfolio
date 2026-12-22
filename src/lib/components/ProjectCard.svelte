@@ -49,16 +49,24 @@
 
 <style>
     .project-card {
-        background: var(--surface);
-        border: 1px solid var(--border);
+        background: linear-gradient(
+            145deg,
+            var(--card-gradient-start),
+            var(--card-gradient-end)
+        );
+        border: 1px solid var(--border-blue);
         border-radius: 14px;
         overflow: hidden;
-        transition: transform 0.2s, box-shadow 0.2s;
+        box-shadow: 0 0 18px var(--blue-glow-soft);
+        transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
 
     .project-card:hover {
         transform: translateY(-5px);
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+        border-color: var(--border-glow);
+        box-shadow:
+            0 0 12px var(--blue-glow),
+            0 0 30px var(--blue-glow);
     }
 
     .project-image {

@@ -1,0 +1,74 @@
+:root {
+    /* =========================
+       BACKGROUNDS
+    ========================= */
+
+    --background: #0b111b;
+    --surface: #111a28;
+    --surface-alt: #192638;
+    --surface-card: #192333;
+    --surface-resume: #101824;
+    --surface-footer: #0b111b;
+
+    /* =========================
+       TEXT
+    ========================= */
+
+    --text: #e8edf5;
+    --text-muted: #a0aaba;
+
+    /* =========================
+       BLUE ACCENTS
+    ========================= */
+
+    --accent: #75a9ed;
+    --accent-hover: #a8caff;
+    --accent-dark: #4784d5;
+
+    /* =========================
+       BORDERS
+    ========================= */
+
+    --border: #26364c;
+    --border-subtle: rgba(85, 145, 220, 0.20);
+    --border-blue: rgba(85, 145, 220, 0.25);
+    --border-glow: rgba(85, 155, 255, 0.65);
+
+    /* =========================
+       BLUE GLOW EFFECTS
+    ========================= */
+
+    --blue-glow: rgba(65, 145, 255, 0.18);
+    --blue-glow-soft: rgba(40, 110, 220, 0.06);
+    --blue-glow-medium: rgba(65, 145, 255, 0.20);
+    --blue-glow-strong: rgba(65, 145, 255, 0.40);
+
+    /* =========================
+       GRADIENT COLORS
+    ========================= */
+
+    --background-glow: rgba(25, 65, 120, 0.16);
+    --card-gradient-start: #192333;
+    --card-gradient-end: #111a28;
+    --tag-gradient-start: #172337;
+    --tag-gradient-end: #111b2b;
+    --button-gradient-start: #659ee8;
+    --button-gradient-end: #4784d5;
+    --button-gradient-hover-start: #8bbcff;
+    --button-gradient-hover-end: #619ce9;
+    --resume-glow: rgba(35, 85, 155, 0.12);
+
+    /* =========================
+       TAGS
+    ========================= */
+
+    --tag-background: #172337;
+    --tag-text: #c3d1e2;
+
+    /* =========================
+       OTHER
+    ========================= */
+
+    --success: #8bc9a5;
+    --button-text: #080f1b;
+}
